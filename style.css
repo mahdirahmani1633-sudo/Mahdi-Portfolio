@@ -1,0 +1,602 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+ body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    background: #07072f;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+::selection {
+    background-color: black;
+    color: orangered;
+}
+
+.header, footer {
+    background: transparent;
+}
+html {
+    scroll-behavior: smooth;
+}
+
+/*____________________________part Navbar_____________________*/
+.navbar{
+    position: fixed;
+    top: 10px;
+    left: 3%;
+    width: 94%;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 30px;
+    background: rgba(5, 8, 25, 0.75);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(124, 92, 255, 0.3);
+    border-radius: 15px;
+    box-sizing: border-box;
+    z-index: 1000;
+}
+
+.logo-m {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-m span {
+    font-size: 55px;
+    color: #7c5cff;
+    font-weight: 900;
+    font-family: 'Oxanium', sans-serif;
+    position: absolute;
+    bottom: 10px;
+}
+
+.logo-m h2 {
+    font-size: 28px;
+    color: rgb(4, 157, 246);
+    font-weight: bold;
+    font-family: tahoma;
+    position: absolute;
+    left: 90px;
+    top: 25px;
+}
+
+.nav-list {
+    display: flex;
+     gap: 50px;
+     color: white;
+     padding: 30px;
+    padding-left: 500px;
+     font-size: 18px;
+     list-style: none;
+}
+
+.nav-list a {
+    display: inline-block;
+    transition: all 0.5s ease;
+    text-decoration: none;
+    color: rgba(255, 255, 255, 0.84);
+    text-shadow:  1px 1px 2px black;
+     text-shadow: 0 0 10px #7c5cff;
+     text-shadow: 0 0 20px #7c5cff;
+
+}
+.nav-list a:hover {
+     transform:  scale(1.3);
+    color: #068ee3;
+     
+}
+
+.nav-list a.active {
+    color: #7c5cff;
+    text-shadow:  1px 1px 2px black;
+    border-bottom: 3px solid #004dff;
+    padding-bottom: 12px;
+}
+/*____________________________part Header_____________________*/
+.header {
+    width: 100%;
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    background-color: #07072f;
+    background: transparent;
+   /*
+   برای بک گراند ترکیبی !
+    background: radial-gradient(circle at 20% 30%, #310d3d, #012329,#520215, #032569, transparent); 
+    background: radial-gradient(circle at 80% 70%, #2f083c, #04292f,#490212, #031f58, transparent);
+   */
+}
+
+.name {
+    font-size: 40px;
+    background: linear-gradient(to right,#0385d6, #6f00ff,#570808 );
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    
+   position: relative;
+   top: 120px;
+   left: 160px;
+    font-family:  Tahoma;
+}
+.name .hand {
+    color: navajowhite;
+}
+
+.job-title {
+    color:#9fc5dd;
+    font-size: 20px;
+     margin-left: 230px;
+     margin-top: 130px;
+
+}
+
+.description {
+    color: whitesmoke;
+    font-size: 25px;
+    margin-top: 50px;
+    margin-left: 100px;
+}
+
+.pic {
+    height: 450px;
+    width: 400px;
+    margin-left: 800px;
+    margin-top: -230px;
+    -webkit-mask-image: linear-gradient(to bottom, black 75%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to bottom, black 75%, transparent 100%);
+}
+
+
+.signature {
+    height: 250px;
+    width: 350px;
+    margin-left: 430px;
+    margin-top: -190px;
+    -webkit-mask-image: linear-gradient(to bottom, black 75%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to bottom, black 75%, transparent 100%);
+}
+
+
+
+.logo {
+    font-size: 30px;
+    color: rgb(3, 102, 231);
+    margin-left: 120px;
+    margin-top: -110px;
+    padding: 10px;
+    display: flex;
+    gap: 20px;
+}
+
+.logo i:hover {
+    color: #6f06f8;
+    text-shadow:  1px 1px 2px black;
+    transition: all 0.3s ease;
+    transform:  scale(1.2);
+}
+
+.logo a,
+.logo a:visited {
+    text-decoration: none;
+    color: rgb(3, 102, 231);
+}
+/*____________________________part About_____________________*/
+
+.about {
+    background-color: #07072f;
+    width: 100%;
+    min-height: 100vh;
+}
+
+.about h2 {
+
+    font-size: 40px;
+    position: relative;
+    left: 140px ;
+    top: 100px;
+    border-left: 5px solid #45059a ;
+    width: 200px;
+    padding-left:5px ;
+}
+
+.about h2 {
+    background: linear-gradient(to right, #45059a , #00d4ff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.about h3 {
+    color: whitesmoke;
+    position: relative;
+    top: 100px;
+    left: 150px;
+    font-size: 25px;
+    text-shadow:  1px 1px 2px black;
+    width: 200px;
+}
+
+.about p {
+    color: gray ;
+    font-size: 20px;
+    line-height: 1.5;
+    width: 480px;
+    position: relative;
+    top: 110px;
+    left: 102px;
+    
+}
+
+.iconscode {
+    position: relative;
+    height: 350px;
+
+}
+.fa-desktop {
+    color: #068ee3;
+    font-size: 100px;
+    position: absolute;
+    left: 150px;
+    bottom: 100px;
+
+
+}
+
+.fa-laptop {
+    color: #3903c4;
+    font-size: 140px;
+    position: absolute;
+    top: 220px;
+    left: 220px;
+}
+.fa-java {
+    color: rgb(231, 202, 163);
+    font-size: 130px;
+    position: absolute;
+    left: 322px;
+    bottom: 130px ;
+}
+
+.code1 {
+    color: #7c5cff;
+    font-size: 60px;
+    position: absolute;
+    top: 250px;
+    left: 270px;
+}
+
+.code2 {
+    color: #4e0244;
+    font-size: 40px;
+    position: absolute;
+    left: 180px;
+    bottom: 145px;
+}
+
+.fa-react {
+    font-size: 100px;
+    color: orangered;
+    position: absolute;
+    top: 260px;
+    left: 120px;
+}
+
+.interests {
+    background-color: rgba(7, 7, 47, 0.8);
+    border-radius: 10px;
+    border: 1px solid #45059a;
+    box-shadow: 0 0 20px #00ff8830;
+    width: 280px;
+    position: absolute;
+    right: 30px;
+    top: 700px;
+    height: 360px;
+    
+}
+
+.interests ul {
+    list-style: none;
+    padding: 0;
+}
+.interests li {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+    padding-left: 30px;
+    margin-top: 35px;
+}
+
+.interests li i {
+    font-size: 20px;
+    background: linear-gradient( to right, #0386f2, #f1f3e2, #9503f7);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    width: 30px;
+}
+
+.interests li span {
+    background: linear-gradient( to right, #5303f3,#039df6);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    font-size: 18px;
+    margin: 0;
+    font-family: Tahoma;
+}
+
+.interests li .int1 {
+    background: linear-gradient( to right, #3733f3, #f1f3e2, #039ef7);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    font-size: 25px;
+}
+/*____________________________part Goals_____________________*/
+.goals {
+    width: 100%;
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    background-color: #07072f;
+    background: transparent;
+    position: relative;
+}
+
+
+.goals-title h2 {
+    color: #3733f3;
+    font-size: 45px;
+    text-align: center;
+    position: absolute;
+    top: 95px;
+    right: 530px;
+}
+
+.goals-title h2 span {
+    color: #7c5cff;
+}
+
+.goals-title p {
+    color: orangered;
+    font-size: 20px;
+    text-align: center;
+    position: absolute;
+    top: 150px;
+    left: 350px;
+    border: 1px solid rgba(0, 0, 255, 0.355);
+    padding: 10px;
+    border-radius: 10px;
+   background: rgba(5, 8, 25, 0.75);
+    backdrop-filter: blur(70px);
+    -webkit-backdrop-filter: blur(70px);
+    
+}    
+
+.goals-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 5px;
+    position: relative;
+    top: 210px;
+    left: 80px;
+
+    
+
+}
+.goals-card {
+    background: rgba(138, 1, 250, 0.1);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgb(2, 81, 164);
+    border-radius: 15px;
+    width: 1100px;
+    height: 70px;
+}
+
+.goals-card i {
+    color: #004dff;
+    font-size: 60px;
+    position: absolute;
+    left: 20px;
+    top: 5px;
+}
+
+.goals-card h3 {
+    color: #6203fc;
+    position: absolute;
+    left: 120px;
+    top: 10px;
+    font-size: 40px;
+    font-family: 'Poppins', sans-serif;
+}
+.goals-card .line {
+    color:orangered;
+    position: absolute;
+    left: 520px;
+    top: -6px;
+    font-size: 60px;
+}
+
+.goals-card p {
+    color: rgb(193, 144, 236);
+    position: absolute;
+    left: 600px;
+    top: 15px;
+    font-size:  30px;
+    direction: rtl;
+    text-align: right;
+    
+}
+
+.goals-card:nth-child(1) i {
+    background: linear-gradient(135deg, #004dff, #9702fa);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+.goals-card:nth-child(2) i {
+    background: linear-gradient(to right, #6d0227, #5302f4);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+.goals-card:nth-child(3) i {
+    background: linear-gradient(to right, #c103de, #0000007c);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    position: absolute;
+    left: 25px;
+}
+.goals-card:nth-child(4) i {
+    background: linear-gradient(to bottom,#00000045, #573223);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.goals-footer {
+    color: rgb(108, 107, 103);
+    font-size: 30px;
+    position: absolute;
+    left: 450px;
+    top: 520px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+/*____________________________part footer_____________________*/
+
+.contact {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #07072f;
+    position: relative;
+    
+}
+
+.contact h1 {
+    color: #004cff;
+    font-size: 40px;
+    position: absolute;
+    left: 500px;
+    top:100px;
+    
+}
+.contact h1 span {
+    color: #7c5cff;
+}
+
+.contact p:nth-child(2) {
+    color: rgb(147, 135, 130);
+    font-size: 23px;
+    position: absolute;
+    left: 380px;
+    top: 160px;
+}
+
+.contact h3 {
+    color: whitesmoke;
+    font-size: 25px;
+    position: absolute;
+    top: 250px;
+    left: 550px;
+}
+.connect-icon {
+    color: red;
+    font-size: 40px;
+    position: absolute;
+    top: 300px;
+    left: 525px;
+    display: flex;
+    gap: 20px;
+}
+.connect-icon a {
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+.connect-icon :hover {
+    color : #7c7c7c;
+    transform: translateY(-10px) 
+                rotate(10deg)
+                scale(1.2)
+}
+
+
+.contact-envelope {
+    color: #7c5cff;
+}
+
+.contact-telegram {
+    color: #039df6;
+}
+.contact-instagram {
+    color: #a308e0;
+}
+.contact-github {
+    color: whitesmoke;
+}
+.contact-btn {
+    color: whitesmoke;
+    font-size: 20px;
+    position: absolute;
+    top: 370px;
+    left: 570px;
+    background-color:#6a39e9 ;
+    padding: 10px;
+    border-radius: 15px;
+    text-decoration: none;
+     transition: all 0.3s ease;
+     display: inline-block;
+}
+.nmad  {
+   padding-right: 10px;
+   color: orangered;
+}
+
+.contact-btn i {
+    transition: 0.3s ease;
+    text-decoration: none;
+}
+.contact-btn :hover  {
+    transform: scale(1.3);
+    color: whitesmoke;
+}
+
+.contact-footer {
+    width: 90%;
+    padding: 45px 0;
+    border-top: 1px solid #292936;
+    text-align: center;
+    position: absolute;
+    bottom: -30px;
+    left: 60px;
+}
+.contact-footer p {
+    color: #888899;
+    font-size: 20px;
+    transition: 0.3s ease;
+    position: absolute;
+    top: 20px;
+    left: 380px;
+    font-family: 'Roboto', sans-serif;
+}
+.contact-footer p:hover {
+    color: #7c5cff;
+}
+
